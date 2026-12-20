@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI",
+  "description": "Calm, emotionally intelligent bilingual AI assistant fluent in English, Urdu, and Roman Urdu with topic continuity and voice support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
